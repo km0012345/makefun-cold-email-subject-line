@@ -8,8 +8,8 @@ One reusable fill-in subject-line formula plus one filled example for
 the [make.fun bounty](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68),
 under 40 words in total. The line leads with the recipient's name and
 a concrete trigger at their company, follows with a named peer's
-measured result in a stated timeframe, and closes with a low-friction
-question — six obvious slots an outreach team can refill for any
+measured result in a stated timeframe, and closes by offering the
+breakdown — six obvious slots an outreach team can refill for any
 recipient or offer. `main.ts` writes it to `/output/entry.txt`,
 inside the 280-character gate, and checks both limits before writing.
 
